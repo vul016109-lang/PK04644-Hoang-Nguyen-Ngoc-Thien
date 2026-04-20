@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Trang web giới thiệu bản thân Hoàng Nguyễn Ngọc Thiên - Sinh viên Công nghệ Thông tin">
+    <title>Hoàng Nguyễn Ngọc Thiên | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background Particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">Ngọc Thiên</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active" data-section="home">Trang chủ</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">Giới thiệu</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Kỹ năng</a></li>
+                <li><a href="#education" class="nav-link" data-section="education">Học vấn</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Dự án</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Liên hệ</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge animate-fade-up">
+                    <span class="badge-dot"></span>
+                    Sinh viên Công nghệ Thông tin
+                </div>
+                <h1 class="hero-title animate-fade-up delay-1">
+                    Xin chào, tôi là
+                    <span class="gradient-text">Hoàng Nguyễn Ngọc Thiên</span>
+                </h1>
+                <p class="hero-subtitle animate-fade-up delay-2">
+                    Sinh viên chuyên ngành <strong>Công nghệ Thông tin Ứng dụng Phần mềm</strong>.
+                    Đam mê công nghệ, sáng tạo và luôn khát khao học hỏi những điều mới mẻ.
+                </p>
+                <div class="hero-actions animate-fade-up delay-3">
+                    <a href="#about" class="btn btn-primary">
+                        <span>Khám phá thêm</span>
+                        <i class="fas fa-arrow-down"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Liên hệ ngay</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+                <div class="hero-stats animate-fade-up delay-4">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="PK04644">PK04644</span>
+                        <span class="stat-label">Mã sinh viên</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">CNTT</span>
+                        <span class="stat-label">Chuyên ngành</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">ƯD PM</span>
+                        <span class="stat-label">Hướng chuyên sâu</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual animate-fade-up delay-2">
+                <div class="avatar-wrapper">
+                    <div class="avatar-glow"></div>
+                    <div class="avatar-ring"></div>
+                    <img src="avatar.png" alt="Hoàng Nguyễn Ngọc Thiên" class="avatar-image">
+                    <div class="avatar-decorations">
+                        <span class="decoration decoration-1">💻</span>
+                        <span class="decoration decoration-2">🚀</span>
+                        <span class="decoration decoration-3">⚡</span>
+                        <span class="decoration decoration-4">🎯</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Cuộn xuống</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Về tôi</span>
+                <h2 class="section-title">Giới thiệu <span class="gradient-text">bản thân</span></h2>
+                <p class="section-desc">Tìm hiểu thêm về con người và hành trình của tôi</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass-card">
+                    <div class="about-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Thông tin cá nhân</h3>
+                    <ul class="info-list">
+                        <li>
+                            <span class="info-label"><i class="fas fa-id-card"></i> Họ và tên:</span>
+                            <span class="info-value">Hoàng Nguyễn Ngọc Thiên</span>
+                        </li>
+                        <li>
+                            <span class="info-label"><i class="fas fa-hashtag"></i> Mã sinh viên:</span>
+                            <span class="info-value highlight">PK04644</span>
+                        </li>
+                        <li>
+                            <span class="info-label"><i class="fas fa-laptop-code"></i> Chuyên ngành:</span>
+                            <span class="info-value">CNTT Ứng dụng Phần mềm</span>
+                        </li>
+                        <li>
+                            <span class="info-label"><i class="fas fa-map-marker-alt"></i> Địa chỉ:</span>
+                            <span class="info-value">Việt Nam</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Sở thích & Đam mê</h3>
+                    <div class="hobby-grid">
+                        <div class="hobby-item">
+                            <span class="hobby-emoji">💻</span>
+                            <span>Lập trình</span>
+                        </div>
+                        <div class="hobby-item">
+                            <span class="hobby-emoji">🎮</span>
+                            <span>Gaming</span>
+                        </div>
+                        <div class="hobby-item">
+                            <span class="hobby-emoji">📚</span>
+                            <span>Đọc sách</span>
+                        </div>
+                        <div class="hobby-item">
+                            <span class="hobby-emoji">🎵</span>
+                            <span>Âm nhạc</span>
+                        </div>
+                        <div class="hobby-item">
+                            <span class="hobby-emoji">🏃</span>
+                            <span>Thể thao</span>
+                        </div>
+                        <div class="hobby-item">
+                            <span class="hobby-emoji">🌍</span>
+                            <span>Khám phá</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-card glass-card full-width">
+                    <div class="about-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <h3>Về bản thân</h3>
+                    <p class="about-text">
+                        Tôi là <strong>Hoàng Nguyễn Ngọc Thiên</strong>, sinh viên ngành <strong>Công nghệ Thông tin Ứng
+                            dụng Phần mềm</strong>
+                        với mã số <strong>PK04644</strong>. Tôi luôn đam mê với công nghệ và mong muốn trở thành một lập
+                        trình viên chuyên nghiệp.
+                        Với tinh thần học hỏi không ngừng, tôi tin rằng mỗi ngày đều là cơ hội để phát triển và hoàn
+                        thiện bản thân.
+                        Tôi yêu thích việc giải quyết vấn đề thông qua code và luôn tìm kiếm những thách thức mới trong
+                        lĩnh vực phần mềm.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Năng lực</span>
+                <h2 class="section-title">Kỹ năng <span class="gradient-text">chuyên môn</span></h2>
+                <p class="section-desc">Những công nghệ và kỹ năng tôi đang không ngừng phát triển</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card glass-card">
+                    <div class="skill-icon" style="--skill-color: #E44D26;">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML5</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85" style="--bar-color: #E44D26;"></div>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon" style="--skill-color: #1572B6;">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS3</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="80" style="--bar-color: #1572B6;"></div>
+                    </div>
+                    <span class="skill-percent">80%</span>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon" style="--skill-color: #F7DF1E;">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="70" style="--bar-color: #F7DF1E;"></div>
+                    </div>
+                    <span class="skill-percent">70%</span>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon" style="--skill-color: #764ABC;">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="65" style="--bar-color: #764ABC;"></div>
+                    </div>
+                    <span class="skill-percent">65%</span>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon" style="--skill-color: #4479A1;">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>SQL / Database</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="60" style="--bar-color: #4479A1;"></div>
+                    </div>
+                    <span class="skill-percent">60%</span>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon" style="--skill-color: #F05032;">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3>Git</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="55" style="--bar-color: #F05032;"></div>
+                    </div>
+                    <span class="skill-percent">55%</span>
+                </div>
+            </div>
+            <!-- Soft Skills -->
+            <div class="soft-skills">
+                <h3 class="soft-skills-title">Kỹ năng mềm</h3>
+                <div class="soft-skills-grid">
+                    <div class="soft-skill-item">
+                        <div class="soft-skill-icon">🤝</div>
+                        <span>Làm việc nhóm</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <div class="soft-skill-icon">💡</div>
+                        <span>Tư duy sáng tạo</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <div class="soft-skill-icon">🕐</div>
+                        <span>Quản lý thời gian</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <div class="soft-skill-icon">📢</div>
+                        <span>Giao tiếp</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <div class="soft-skill-icon">🔍</div>
+                        <span>Giải quyết vấn đề</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <div class="soft-skill-icon">📖</div>
+                        <span>Tự học</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Học vấn</span>
+                <h2 class="section-title">Quá trình <span class="gradient-text">học tập</span></h2>
+                <p class="section-desc">Hành trình học tập và phát triển của tôi</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-badge">Hiện tại</div>
+                        <h3>FPT Polytechnic
+
+                        </h3>
+                        <h4>Công nghệ Thông tin - Ứng dụng Phần mềm</h4>
+                        <p class="timeline-info">
+                            <i class="fas fa-id-badge"></i> Mã sinh viên: <strong>PK04644</strong>
+                        </p>
+                        <p class="timeline-desc">
+                            Đang theo học chuyên ngành Công nghệ Thông tin với hướng chuyên sâu Ứng dụng Phần mềm.
+                            Tập trung nghiên cứu và phát triển các ứng dụng phần mềm hiện đại,
+                            học tập các công nghệ tiên tiến và rèn luyện kỹ năng lập trình.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="tag">Lập trình</span>
+                            <span class="tag">Cơ sở dữ liệu</span>
+                            <span class="tag">Mạng máy tính</span>
+                            <span class="tag">Phát triển phần mềm</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>Trung học Phổ thông</h3>
+                        <h4>Hoàn thành chương trình THPT</h4>
+                        <p class="timeline-desc">
+                            Tốt nghiệp chương trình Trung học Phổ thông, tích lũy kiến thức nền tảng
+                            và phát hiện niềm đam mê với lĩnh vực Công nghệ Thông tin.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Dự án</span>
+                <h2 class="section-title">Các dự án <span class="gradient-text">nổi bật</span></h2>
+                <p class="section-desc">Những dự án tôi đã và đang thực hiện</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card glass-card">
+                    <div class="project-thumbnail">
+                        <div class="project-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                        <div class="project-icon-large">🌐</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Website Portfolio</h3>
+                        <p>Trang web giới thiệu bản thân được xây dựng bằng HTML, CSS và JavaScript với thiết kế hiện
+                            đại.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass-card">
+                    <div class="project-thumbnail">
+                        <div class="project-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                        <div class="project-icon-large">📱</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Ứng dụng Quản lý</h3>
+                        <p>Ứng dụng quản lý công việc giúp theo dõi và tổ chức các task hiệu quả hơn.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass-card">
+                    <div class="project-thumbnail">
+                        <div class="project-overlay">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                        <div class="project-icon-large">🎨</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>UI/UX Design</h3>
+                        <p>Thiết kế giao diện người dùng cho các ứng dụng di động và web với trải nghiệm tối ưu.</p>
+                        <div class="project-tech">
+                            <span>Figma</span>
+                            <span>Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Liên hệ</span>
+                <h2 class="section-title">Kết nối <span class="gradient-text">với tôi</span></h2>
+                <p class="section-desc">Hãy liên hệ nếu bạn muốn hợp tác hoặc trao đổi</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card glass-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>ngocthien@gmail.com</p>
+                </div>
+                <div class="contact-card glass-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Điện thoại</h3>
+                    <p>+84 0901998239</p>
+                </div>
+                <div class="contact-card glass-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-facebook"></i>
+                    </div>
+                    <h3>Facebook</h3>
+                    <p> Ngọc Thiên</p>
+                </div>
+                <div class="contact-card glass-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <h3>GitHub</h3>
+                    <p>github.com/ngocthien</p>
+                </div>
+            </div>
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper glass-card">
+                <h3>Gửi tin nhắn cho tôi</h3>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Họ và tên</label>
+                            <input type="text" id="name" placeholder="Nhập họ tên của bạn" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="Nhập email của bạn" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Chủ đề</label>
+                        <input type="text" id="subject" placeholder="Chủ đề tin nhắn" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Nội dung</label>
+                        <textarea id="message" rows="5" placeholder="Nhập nội dung tin nhắn..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Gửi tin nhắn</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">✦</span>
+                    <span class="logo-text">Ngọc Thiên</span>
+                </div>
+                <p class="footer-text">
+                    © 2026 Hoàng Nguyễn Ngọc Thiên | MSV: PK04644 | CNTT Ứng dụng Phần mềm
+                </p>
+                <div class="footer-socials">
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
